@@ -77,9 +77,19 @@ $event = array(
                 </div><!-- ./col -->
             </div><!-- ./row -->
 
+
+            <style>
+                .event-schedule [class*="col-"] img {
+                    border-radius: 16px;
+                    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+                    border: 1px solid #999;
+                }
+            </style>
+            <div class="event-schedule">
+
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Friday - Dec 11, 2026</h3>
+                    <h3>Friday, December 11, 2026</h3>
                 </div>
             </div><!-- ./row -->
 
@@ -92,7 +102,7 @@ $event = array(
 
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Saturday - Dec 12, 2026</h3>
+                    <h3>Saturday, December 12, 2026</h3>
                 </div>
             </div><!-- ./row -->
 
@@ -107,13 +117,6 @@ $event = array(
                             <img class="img-responsive my-3" src="/images/event-list/alumni/agc-sail-away.jpg">
                         </div>
                         <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-welcome-reception.jpg">
-                        </div>
-                        
-                        <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-door-decorations.jpg">
-                        </div>
-                        <div class="col-sm-4 col-12">
                             <img class="img-responsive my-3" src="/images/event-list/alumni/agc-rep-your-hbcu.jpg">
                         </div>
                     </div><!-- ./row -->
@@ -123,7 +126,7 @@ $event = array(
 
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Sunday - Dec 13, 2026(Day at Sea)</h3>
+                    <h3>Sunday, December 13, 2026</h3>
                 </div>
             </div><!-- ./row -->
             
@@ -131,19 +134,14 @@ $event = array(
                 <div class="col-sm-10">
                     <div class="row mb-20">
                         <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-healthy-heels.jpg">
-                        </div>
-                        <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-slot-pull.jpg">
-                        </div>
-                        <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-duck-hunt.jpg">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-yollo-and-chill-at-sea.jpg">
                         </div>
 
-                        <div class="col-sm-4 col-12 mt-10">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-line-dance.jpg">
+                        <div class="col-sm-4 col-12">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-half-moon-cay.jpg">
                         </div>
-                        <div class="col-sm-4 col-12 mt-10">
+
+                        <div class="col-sm-4 col-12">
                             <img class="img-responsive my-3" src="/images/event-list/alumni/agc-chocolate-fun-and-sexy.jpg">
                         </div>
                     </div> <!-- ./row -->
@@ -152,7 +150,7 @@ $event = array(
             
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Monday - Dec 14, 2026</h3>
+                    <h3>Monday, December 14, 2026</h3>
                 </div>
             </div><!-- ./row -->
 
@@ -160,15 +158,19 @@ $event = array(
                 <div class="col-sm-10">
                     
                     <div class="row mb-20">
-                    <div class="col-sm-4 col-12">
-                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-healthy-heels.jpg">
-                    </div>
-                    <div class="col-sm-4 col-12">
-                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-costa-maya-tour.jpg">
-                    </div>
-                    <div class="col-sm-4 col-12">
-                    <img class="img-responsive my-3" src="/images/event-list/alumni/agc-boots-and-dukes.jpg">
-                    </div>
+                        <div class="col-sm-6 col-12">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-day-at-sea.jpg">
+                        </div>
+                        <div class="col-sm-6 col-12">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-slot-pull.jpg">
+                        </div>
+                        <div class="col-sm-6 col-12">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-line-dance.jpg">
+                        </div>
+                        
+                        <div class="col-sm-6 col-12">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-boots-and-dukes.jpg">
+                        </div>
                     </div> <!-- ./row -->
 
                 </div><!-- ./col -->
@@ -176,7 +178,7 @@ $event = array(
 
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Tuesday - Dec 15, 2026 </h3>
+                    <h3>Tuesday, December 15, 2026 </h3>
                 </div>
             </div><!-- ./row -->
 
@@ -184,13 +186,10 @@ $event = array(
                 <div class="col-sm-10">
                     
                     <div class="row mb-20">
-                        <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-healthy-heels.jpg">
+                        <div class="col-sm-6 col-12">
+                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-amber-cove.jpg">
                         </div>
-                        <div class="col-sm-4 col-12">
-                            <img class="img-responsive my-3" src="/images/event-list/alumni/agc-belize-tour.jpg">
-                        </div>
-                        <div class="col-sm-4 col-12">
+                        <div class="col-sm-6 col-12">
                         <img class="img-responsive my-3" src="/images/event-list/alumni/agc-black-hollywood.jpg">
                         </div>
                     </div> <!-- ./row -->
@@ -200,7 +199,7 @@ $event = array(
 
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Wednesday - Dec 16, 2026</h3>
+                    <h3>Wednesday, December 16, 2026</h3>
                 </div>
             </div><!-- ./row -->
 
@@ -208,13 +207,10 @@ $event = array(
                 <div class="col-sm-10">
                     
                 <div class="row mb-20">
-                    <div class="col-sm-4 col-12">
-                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-healthy-heels.jpg">
+                    <div class="col-sm-6 col-12">
+                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-grand-turk-tour.jpg">
                     </div>
-                    <div class="col-sm-4 col-12">
-                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-cozumel-tour.jpg">
-                    </div>
-                    <div class="col-sm-4 col-12">
+                    <div class="col-sm-6 col-12">
                         <img class="img-responsive my-3" src="/images/event-list/alumni/agc-ugly-sweater.jpg">
                     </div>
                     
@@ -226,7 +222,7 @@ $event = array(
 
             <div class="row justify-content-center">
                 <div class="col-sm-10">
-                    <h3>Thursday - Dec 17, 2026 (Day at Sea)</h3>
+                    <h3>Thursday, December 17, 2026 (Day at Sea)</h3>
                 </div>
             </div><!-- ./row -->
 
@@ -234,12 +230,7 @@ $event = array(
                 <div class="col-sm-10">
                     
                 <div class="row mb-20">
-                    <div class="col-sm-4 col-12">
-                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-healthy-heels.jpg">
-                    </div>
-                    <div class="col-sm-4 col-12">
-                        <img class="img-responsive my-3" src="/images/event-list/alumni/agc-yollo-and-chill-at-sea.jpg">
-                    </div>
+                    
                     <div class="col-sm-4 col-12">
                         <img class="img-responsive my-3" src="images/event-list/alumni/agc-duck-hunt-happyhour.jpg">
                     </div>
@@ -248,7 +239,7 @@ $event = array(
 
                 </div><!-- ./col -->
             </div><!-- ./row -->
-
+            </div><!-- ./event-schedule -->            
 
             <div class="row justify-content-center mb-40">
                 <div class="col-md-10 text-center">

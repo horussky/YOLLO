@@ -93,7 +93,7 @@
 					<p class="upcoming-events__title">
 						<?php echo $event->title; ?>
 						<?php if ($isHappeningNow): ?>
-							<span class="happening-now">Live Now!</span>
+							<span class="happening-now">Live Now!</span> 
 						<?php endif; ?>
 					</p> 
 					<p class="upcoming-events__location">

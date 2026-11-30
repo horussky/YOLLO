@@ -355,7 +355,7 @@ From the moment you arrive until the final performance, we'll take care of the d
                             
                             <div class="tab" aria-label="buy">
                                 <h2 class="h4">Buy Cruise Now</h2>   
-                                <div class="mb-20" id="eventbrite-widget-container-1534369643909"></div>
+                                <div class="mb-20" id="eventbrite-widget-container-1994818171851"></div>
                             </div><!-- ./ buy now -->
 
                     </div><!-- end of responsive-tabs -->
@@ -394,8 +394,8 @@ From the moment you arrive until the final performance, we'll take care of the d
 
 	window.EBWidgets.createWidget({
 		widgetType: 'checkout',
-		eventId: '1534369643909',
-		iframeContainerId: 'eventbrite-widget-container-1534369643909',
+		eventId: '1994818171851',
+		iframeContainerId: 'eventbrite-widget-container-1994818171851',
 		iframeContainerHeight: 425,  
 		onOrderComplete: exampleCallback
 	});

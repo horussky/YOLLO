@@ -57,19 +57,23 @@
 										"images/slides/splash-alumni.jpg", //img
 										"/alumni-getaway-cruise", //link
 										"View Alumni Getaway Cruise"), //text
-									new Slide(
+									/*new Slide(
 										"images/slides/splash-mmf.jpg", //img
 										"/nati-music-festival", //link
 										"View Cincinnati Music Festival"), //text
 									new Slide(
 										"images/slides/splash-ghana.jpg", //img
 										"/ghana-takeover", //link
-										"View The Ghana Takeover"), //text
+										"View The Ghana Takeover"), //text*/
 									new Slide(
 										"images/slides/splash-gsc.jpg", //img
 										"/nati-music-festival", //link
 										"View Grown & Sophisticated"), //text
 									new Slide(
+										"images/slides/splash-mcc.jpg", //img
+										"/classic", //link
+										"View Magic City Classic"), //text
+									/*new Slide(
 										"images/slides/splash-essence.jpg", //img
 										"/essence-festival", //link
 										"View Essence Festival"), //text
@@ -77,16 +81,23 @@
 										"images/slides/splash-shamrock.jpg", //img
 										"/shamrock-sea-escape", //link
 										"View Shamrock Cruise"), //text
-									/*new Slide(
+									new Slide(
 										"images/slides/splash-nba.jpg", //img
 										"/nba-allstar", //link
 										"View NBA All-Star"), //text
 									new Slide(
+										"images/slides/splash-fade-to-may.jpg", //img
+										"/fade-to-may", //link
+										"View Fade To May"), //text
+									new Slide(
+										"images/slides/splash-ciaa.jpg", //img
+										"/ciaa", //link
+										"View CIAA Tourney"), //text
 									
 									new Slide(
 										"images/slides/splash-urban-fiesta.jpg", //img
 										"/urban-fiesta", //link
-										"View Urban Fiesta"), //text*/
+										"View Urban Fiesta"), //text
 									new Slide(
 										"images/slides/splash-urban-fiesta.jpg", //img
 										"/urban", //link

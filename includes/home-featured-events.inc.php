@@ -117,9 +117,9 @@
         new Event(
             "HBCU Alumni Getaway Cruise",
             "Bahamas, Amber Cove, Grand Turk",
-            "December 14-20, 2026",
-            strtotime("December 14, 2026"),
-            strtotime("December 20, 2026"),
+            "December 12-18, 2026",
+            strtotime("December 12, 2026"),
+            strtotime("December 18, 2026"),
             "images/slides/splash-alumni.jpg",
             "/alumni-getaway-cruise",
             "HBCU alums, join YOLLO for a cruise to Bahamas, Amber Cove, Grand Turk!",
@@ -183,10 +183,10 @@
         new Event(
             "Fade To May",
             "Memphis, TN",
-            "April 30 - May 2, 2027",
+            "April 30 - May 2, 2027", 
             strtotime("April 30, 2027"),
             strtotime("May 2, 2027"),
-            "images/featured-events/featured-event-may.jpg",
+            "images/slides/splash-fade-to-may.jpg",
             "/fade-to-may",
             "",
             ""
