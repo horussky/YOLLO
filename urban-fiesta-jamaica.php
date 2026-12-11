@@ -195,7 +195,7 @@
 
 										<div data-control>When are the payments due?</div>
 										<div data-content>
-										<p>After registration the first payment of $125 is due August 10, 2025 after registration. The second payment of $250 is due by October 10, 2025. The final payment (remaining balance) is due on or before January 10, 2026. If you would like to make payments between due dates that is fine also.</p>
+										<p>After registration the first payment of $125 is due March 28, 2026 after registration. The second payment of $500 is due by April 10, 2026. The final payment (remaining balance) is due on or before April 25, 2026. If you would like to make payments between due dates that is fine also.</p>
 										</div>
 
 									</div><!-- end of accordion-->

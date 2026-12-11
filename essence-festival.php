@@ -65,18 +65,19 @@
 						<div class="tab" aria-label="overview">
 							<h2>Join YOLLO for Essence Festival Weekend 2027!</h2>
  
-							<p>Experience the energy, culture, and excitement of Essence Festival Weekend 2027—the nation's premier celebration of Black music, culture, empowerment, and community. Each year, thousands of visitors from around the world gather in New Orleans for an unforgettable weekend filled with world-class concerts, inspiring speakers, empowering experiences, and nonstop entertainment.</p>
+							<p>A new chapter is beginning, and YOLLO Group Services, Inc. invites you to be part of it!</p>
+
+							<p>For years, New Orleans provided the backdrop for unforgettable ESSENCE Festival memories. From the sounds and flavors of the city to the friendships, celebrations, and cultural experiences shared along the way, the festival’s legacy in the Big Easy will always hold a special place in our hearts.</p>
             
-							<p>From electrifying performances by today's biggest artists to engaging daytime experiences focused on business, wellness, and culture, there's something for everyone during this iconic weekend.</p>
+							<p>Now, the celebration is headed to Atlanta, bringing new opportunities to honor Black music, culture, empowerment, and community. While the destination may be changing, the spirit that has brought us together year after year continues!</p>
             
-							<p>When you travel with YOLLO Group Services, Inc., you'll enjoy a seamless travel experience, exciting exclusive events, and the opportunity to celebrate with an amazing community of travelers who return year after year. <a href="#tabs-5" class="cta-link open-tab">Reserve your 2027 package today!</a></p>
+							<p>Get ready to connect with friends, meet travelers from across the country, and experience the energy and culture that make ESSENCE Festival Weekend so special. From music and entertainment to opportunities for inspiration and celebration, this is your chance to be part of an exciting new beginning. <a href="#tabs-5" class="cta-link open-tab">Reserve your 2027 package today!</a></p>
 
+							<p>When you travel with YOLLO Group Services, Inc., you can look forward to a memorable getaway with a community of travelers who know how to celebrate, connect, and have a great time. Whether you’ve joined us for ESSENCE in New Orleans or are traveling with us for the first time, we can’t wait to make new memories with you in Atlanta!</p>
 
-							<h3>Experience the Legendary All-White Mid-Day Cruise Party – Essence Festival Weekend 2027! </h3>
+							<p>Let’s honor the legacy, embrace the new beginning, and experience ESSENCE Festival Weekend 2027 the YOLLO way—because You Only Live Life Once!</p>							
 
-							<p>Get ready for one of the most anticipated events of Essence Festival Weekend 2027 aboard the legendary 22nd Annual All-White Mid-Day Cruise Party aboard the iconic Creole Queen! More than just a cruise, this unforgettable experience has become a signature tradition and one of the most talked about celebrations of the entire Essence weekend. Set sail on the historic Mississippi River while surrounded by incredible views of New Orleans, amazing people, and an atmosphere filled with nonstop energy.</p>
-        
-        					<p>Dance across multiple decks as top DJs keep the party going with the hottest Hip-Hop, R&B, Southern Soul, and party anthems. Connect with friends, meet new people from across the country, and enjoy an afternoon filled with music, laughter, and unforgettable memories. While all-white attire is strongly encouraged for the ultimate Essence Weekend experience and stunning photo opportunities, it is not required—just bring your best energy and be ready to celebrate!</p>
+							
 
 							<p>Our carefully curated Essence Festival 2027 Hotel & Party Packages are designed to help you enjoy the very best of New Orleans, including world-class entertainment, cultural experiences, networking opportunities, exciting parties, and exclusive events throughout the weekend.
 

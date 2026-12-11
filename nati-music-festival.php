@@ -263,7 +263,7 @@ From the moment you arrive until the final performance, we'll take care of the d
 
                                     <div data-control>What are the payment due dates for Cincinnati Music Festival Packages?</div>
                                     <div data-content>
-                                        <p>To reserve a package each group member pays the $100.00 per person fee. The first payment of $125 is due on or before <strong>September 10, 2026</strong>. The second payment of $150 is due on or before <strong>December 10, 2026</strong>.The final payment (remaining balance) is due on or before <strong>February 10, 2027</strong>. If the announced payment dates have passed contact us for our current payment plan. Any payments after the due date will incur late fees and is subject to cancellation.</p>
+                                        <p>To reserve a package each group member pays the $100.00 per person fee. The first payment of $125 is due on or before <strong>January 10, 2027</strong>. The second payment of $150 is due on or before <strong>February 10, 2027</strong>.The final payment (remaining balance) is due on or before <strong>March 10, 2027</strong>. If the announced payment dates have passed contact us for our current payment plan. Any payments after the due date will incur late fees and is subject to cancellation.</p>
                                     </div>
 
                                     </div><!-- end of accordion-->

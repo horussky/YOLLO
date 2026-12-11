@@ -242,7 +242,7 @@ extract($config);
 
                                     <div data-control>When are the payments due?</div>
                                     <div data-content>
-                                    <p>After registration the first payment of $125 is due December 10, 2025.  The next payment of $250 is due January 03, 2026. The next payment of $700 is due January  20, 2026.  The final payment (remaining balance) is due on or before November 1, 2025.</p>
+                                    <p>After registration the first payment of $125 is due December 20, 2026.  The next payment of $250 is due January 03, 2027. The next payment of $700 is due January  20, 2027.  The final payment (remaining balance) is due on or before February 1, 2027.</p>
                                     </div>
 
                                 </div><!-- end of accordion-->

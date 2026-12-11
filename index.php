@@ -11,6 +11,8 @@
     <link rel="icon" href="favicon-192.png" sizes="192x192">
 	<link rel="apple-touch-icon" href="favicon-180.png" sizes="180x180">
 	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+	<link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#be1e2d">
 </head>
 
 <body>

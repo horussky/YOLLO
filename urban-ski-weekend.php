@@ -217,7 +217,7 @@
 							<div class="accordion open" data-accordion>
 								<div data-control>When are the payments due?</div>
 								<div data-content>
-								<p>Following registration the first payment of $125 is due on or before July 20, 2025.  The second payment of $300 is due on or before September 20, 2025. The final payment (remaining balance) is due on or before November 20, 2025. If the announced payment dates have passed contact us for our current payment plan. Any payments after the due date will incur late fees and is subject to cancellation. If you would like to make payments between due dates you may do so by clicking on the BUY NOW tab above and following the prompts.</p>
+								<p>Following registration the first payment of $125 is due on or before December 20, 2026.  The second payment of $300 is due on or before January 15, 2027. The final payment (remaining balance) is due on or before February 01, 2027. If the announced payment dates have passed contact us for our current payment plan. Any payments after the due date will incur late fees and is subject to cancellation. If you would like to make payments between due dates you may do so by clicking on the BUY NOW tab above and following the prompts.</p>
 
 								</div>
 

@@ -28,6 +28,8 @@ $event = array(
     <link rel="icon" href="favicon-192.png" sizes="192x192">
 	<link rel="apple-touch-icon" href="favicon-180.png" sizes="180x180">
     <link href="../css/global.css?r=<?php echo time(); ?>" rel="stylesheet" type="text/css" />
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta name="theme-color" content="#be1e2d">
 </head>
 <body id="event-pg" class="event-landing">
 <div id="wrap">

@@ -87,7 +87,7 @@
 						<?php include 'includes/uplift-onpage.inc.php'; ?>
                         
                         <div class="table-card mb-40">
-							<div class="tz-note">*All times are based on Central Time Zone.</div>
+							<div class="tz-note">*All times are based on Eastern Time Zone.</div>
 							<table>
 							<tbody><tr class="depart-row">
 								<td class="day">SATURDAY</td>
@@ -189,7 +189,7 @@
 					  <!-- Price Table -->
                         <h2>Cruise Itinerary</h2>
 						<div class="table-card">
-							<div class="tz-note">*All times are based on Central Time Zone.</div>
+							<div class="tz-note">*All times are based on Eastern Time Zone.</div>
 							<table>
 							<tbody><tr class="depart-row">
 								<td class="day">SATURDAY</td>
