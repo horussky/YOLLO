@@ -9,7 +9,8 @@
 		'about'     =>  'About Us', 
 		'faq'       =>  'FAQs', 
 		'contact'   =>  'Contact', 
-		'subscribe' =>  'Subscribe'
+		'subscribe' =>  'Subscribe',
+		'install'   =>  'Install App'
 	);
 ?>
 
@@ -24,6 +25,10 @@
 				<a class="hvr-underline-from-center <?php if($current_url === $top_link){echo $active;} ?>"<?php if($current_url === $top_link){echo 'aria-current="page"';} ?>
 				href="/<?php echo $top_link ?>" target="_blank" rel="noopener noreferrer"><?php echo $link_name ?>
 				</a>
+			</li>
+			<?php elseif($top_link === 'install'): ?>
+			<li class="<?php echo $top_link ?>">
+				<a class="hvr-underline-from-center" href="#" data-pwa-install title="Install the YOLLO app on your device"><?php echo $link_name ?></a>
 			</li>
 			<?php elseif($top_link === 'events'): ?>
 			<li class="events dropdown">

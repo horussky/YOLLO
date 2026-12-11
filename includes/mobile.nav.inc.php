@@ -140,6 +140,7 @@
             <li class="faq"><a title="FAQs" href="/faq">FAQs</a></li>
             <li class="contact"><a title="Contact" href="/contact">Contact</a></li>
             <li class="subscribe"><a title="Subscribe" href="//eepurl.com/bgY6P">Subscribe to Newsletter</a></li>
+            <li class="install"><a title="Install the YOLLO app on your device" href="#" data-pwa-install>Install App</a></li>
         </ul>
     </div>
 </nav>

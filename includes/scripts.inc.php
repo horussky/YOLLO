@@ -131,3 +131,63 @@
  <img height="1" width="1" src="https://www.facebook.com/tr?id=240028790578426&ev=PageView&noscript=1"/>
 </noscript>
 <!-- End Facebook Pixel Code -->
+
+<!-- PWA: manifest and offline support -->
+<script>
+(function () {
+  if (!document.querySelector('link[rel="manifest"]')) {
+    var manifest = document.createElement('link');
+    manifest.rel = 'manifest';
+    manifest.href = '/manifest.webmanifest';
+    document.head.appendChild(manifest);
+  }
+
+  if (!document.querySelector('meta[name="theme-color"]')) {
+    var theme = document.createElement('meta');
+    theme.name = 'theme-color';
+    theme.content = '#be1e2d';
+    document.head.appendChild(theme);
+  }
+
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('/sw.js').catch(function () {
+        // The page remains fully usable if service worker registration is unavailable.
+      });
+    });
+  }
+})();
+</script>
+<script>
+(function () {
+  var installLinks = document.querySelectorAll('[data-pwa-install]');
+
+  window.addEventListener('beforeinstallprompt', function (event) {
+    event.preventDefault();
+    window.deferredPWAPrompt = event;
+  });
+
+  installLinks.forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+
+      if (window.deferredPWAPrompt) {
+        window.deferredPWAPrompt.prompt();
+        window.deferredPWAPrompt.userChoice.finally(function () {
+          window.deferredPWAPrompt = null;
+        });
+        return;
+      }
+
+      var userAgent = navigator.userAgent || navigator.vendor || window.opera;
+      var isIOS = /iPad|iPhone|iPod/.test(userAgent) && !window.MSStream;
+
+      if (isIOS) {
+        window.alert('To install YOLLO: tap Share, then choose “Add to Home Screen.”');
+      } else {
+        window.alert('To install YOLLO, open your browser menu and choose “Install app” or “Add to Home screen.”');
+      }
+    });
+  });
+})();
+</script>
