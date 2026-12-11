@@ -245,7 +245,7 @@ Whether you're a first-time visitor or returning for another incredible Essence 
 
 									<div data-control>What are the payment due dates for Essence 2027 Packages?</div>
 									<div data-content>
-										<p>To reserve a package each group member pays the registration fee $100.00 per person. The first payment of $250 per person is due on or before August 15, 2026. The second payment of $300 per person is due on or before November 10, 2026. The final payment (remaining balance) is due on or before February 01, 2027. If the announced payment dates have passed contact us for our current payment plan. Any payments after the due date will incur late fees and is subject to cancellation. If you would like to make payments between due dates you may do so by clicking on the BUY NOW tab above and following the prompts to partial payments.</p>
+										<p>To reserve a package each group member pays the registration fee $100.00 per person. The first payment of $250 per person is due on or before December 02, 2026. The second payment of $300 per person is due on or before January 02, 2027. The final payment (remaining balance) is due on or before March 02, 2027. If the announced payment dates have passed contact us for our current payment plan. Any payments after the due date will incur late fees and is subject to cancellation. If you would like to make payments between due dates you may do so by clicking on the BUY NOW tab above and following the prompts to partial payments.</p>
 									</div>
 
 								</div><!-- end of accordion-->

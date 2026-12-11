@@ -1,18 +1,18 @@
 <?php
 	return [
 		"metas" => [
-			"title" => "Essence Music Festival 2026 - YOLLO Group Services",
-			"description" => "Join us for the Essence Music Festival 2026 in New Orleans! A weekend of music, black culture, and great performances.",
+			"title" => "Essence Music Festival 2027 - YOLLO Group Services",
+			"description" => "Join us for the Essence Music Festival 2027 in New Orleans! A weekend of music, black culture, and great performances.",
 			"keywords" => "Essence Festival, New Orleans, music festival, 2026, black culture, live music, Essence Music Festival 2026",
 			"canonical" => "https://goyollo.com/essence-festival",
 		],
 
 		"event" => [
-			"title"				=>"Essence Music Festival 2026",
-			"subtitle"			=>"See your Favorte Artist LIVE in NOLA",
-			"location"			=>"New Orleans, LA",
-			"date"				=>"July 3- 5, 2026",
-			"date_start"		=>"July 3, 2026",
+			"title"				=>"Essence Music Festival 2027",
+			"subtitle"			=>"See your Favorte Artist LIVE",
+			"location"			=>"New City TBA",
+			"date"				=>"July 2- 4, 2027",
+			"date_start"		=>"July 2, 2027",
 			"img_url"			=>"../../images/slides/splash-essence-cta.jpg",
 			"img_alt"			=>"Essence Festival"
 		],

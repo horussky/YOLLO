@@ -106,9 +106,9 @@
         new Event(
             "Urban Ski Weekend",
             "Gatlinburg, TN",
-            "Feb 5 - Feb 8, 2027",
-            strtotime("February 5, 2027"),
-            strtotime("February 8, 2027"),
+            "Feb 19 - Feb 22, 2027",
+            strtotime("February 19, 2027"),
+            strtotime("February 22, 2027"),
             "images/slides/splash-urban-ski.jpg",
             "/urban-ski-weekend",
             "Join YOLLO for an unforgettable Urban Ski Weekend in Gatlinburg, Tennessee, with tailored skiing experiences for all skill levels.",
